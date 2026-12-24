@@ -5,3 +5,9 @@
 - PASS · Edge via Playwright, local HTTP, external requests blocked. Fresh and invalid storage, three themes on both pages, new tab persistence, keyboard open and Escape focus restoration, navigation and three empty categories.
 - PASS · Width checks at 320, 390, 820 and 1440 px. Reviewed 12 captures at 390 and 1440 after fixing hover contrast and mobile card rendering.
 - UNVERIFIED · Live project cards and destinations deferred by owner. No deployment or push.
+ 
+## Repository presentation and catalog
+- PASS · GitHub homepage field set and read back as https://coderahub.github.io/ using gh api PATCH repos/CoderaHub/coderahub.github.io. Pages disabled, no push.
+- PASS · English README, custom cover, navigation profile link and eight local card illustrations. Read eight public repository READMEs. Six verified MIT or Apache-2.0 licenses.
+- UNVERIFIED · Code licenses for Masahif and Git Command Manager. Listed separately within their categories.
+- PASS · Extracted git archive, ran node build.mjs, checked JavaScript and parsed nine SVGs. Edge via node Work-Space/test.cjs on loopback verified cover, profile, 2/3/3 cards, eight exact destinations and image loads at 320/390/820/1280 widths. Reviewed desktop preview.
