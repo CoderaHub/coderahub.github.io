@@ -52,15 +52,28 @@ if (filters) {
       empty.append(icon('cube'),element('h2','لا توجد مشاريع في هذه الفئة بعد'),element('p','ستظهر هنا مشاريع «'+category.label+'» عند إضافتها.'))
       results.append(empty)
     }
-    for (const project of category.projects) {
+    const open = category.projects.filter(project => project.license)
+    const other = category.projects.filter(project => !project.license)
+    for (const project of [...open,...other]) {
       if (!/^https:\/\/github\.com\/[\w-]+\/[\w.-]+\/?$/.test(project.url)) continue
       const card = element('article','')
+      if (project === other[0]) {
+        results.append(element('h2','مشاريع أخرى · ترخيص الكود غير مؤكّد'))
+      }
+      card.className = 'project'
+      const picture = element('img','')
+      picture.src = project.image
+      picture.alt = ''
+      picture.width = 640
+      picture.height = 320
       const link = element('a','GitHub ↗')
       link.href = project.url
       link.dir = 'ltr'
+      link.setAttribute('aria-label',project.name+' على GitHub')
+      link.prepend(icon('github'))
       const name = element('h2',project.name)
       name.dir = 'auto'
-      card.append(icon(category.icon),name,element('p',project.description),link)
+      card.append(picture,name,element('p',project.description),link)
       results.append(card)
     }
   }
