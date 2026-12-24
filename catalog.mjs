@@ -9,7 +9,7 @@ export const categories = [
         "description": "نظّم مهام تطوير البرمجيات محليًا ونسّق عمل الوكلاء والمهارات وأدوات الأتمتة.",
         "url": "https://github.com/CoderaHub/AI-Project-Manager-AIPM",
         "image": "cards/aipm.svg",
-        "license": "Apache-2.0",
+        "license": "MIT",
         "en": "Coordinate agents, skills and automation in a local development workspace.",
         "ru": "Координируйте агентов, навыки и автоматизацию в локальной среде разработки."
       },
@@ -36,7 +36,7 @@ export const categories = [
         "description": "اكتب الرسائل والردود وراجع صياغتها بأسلوبك، مع اختيار لغة التعليمات ولغة الرسالة بشكل مستقل.",
         "url": "https://github.com/CoderaHub/AI-Message-Writer",
         "image": "cards/writer.svg",
-        "license": "All Rights Reserved",
+        "license": "MIT",
         "en": "Draft, reply to and revise messages in your own voice. Choose separate languages for instructions and output.",
         "ru": "Пишите и редактируйте сообщения и ответы в своём стиле. Выбирайте язык инструкций и язык ответа отдельно."
       }
@@ -54,7 +54,7 @@ export const categories = [
         "description": "حوّل ملفات الوسائط واضغطها واقصص المقاطع عبر واجهة تفاعلية لأوامر FFmpeg.",
         "url": "https://github.com/CoderaHub/FFmpeg-User-Manager",
         "image": "cards/ffmpeg.svg",
-        "license": "Apache-2.0",
+        "license": "MIT",
         "en": "Convert, compress and trim media through an interactive FFmpeg interface.",
         "ru": "Конвертируйте, сжимайте и обрезайте медиафайлы в интерактивном интерфейсе FFmpeg."
       },
@@ -73,7 +73,6 @@ export const categories = [
         "url": "https://github.com/CoderaHub/Git-Command-Manager",
         "image": "cards/git.svg",
         "license": "MIT",
-        "licensePath": "blob/main/LICENSE",
         "en": "Explore Git commands, manage local repositories and work with GitHub from the terminal.",
         "ru": "Изучайте команды Git, управляйте локальными репозиториями и работайте с GitHub из терминала."
       }
@@ -100,7 +99,7 @@ export const categories = [
         "description": "اقرأ القرآن وراجع حفظك في سبع طبعات مدمجة على أندرويد دون اتصال بالإنترنت.",
         "url": "https://github.com/CoderaHub/Masahif-Al-Quran-Al-Karim",
         "image": "cards/masahif.svg",
-        "license": null,
+        "license": "MIT",
         "en": "Read and memorize the Quran offline with seven built-in editions for Android.",
         "ru": "Читайте и заучивайте Коран без интернета. В приложение для Android встроено семь изданий."
       }

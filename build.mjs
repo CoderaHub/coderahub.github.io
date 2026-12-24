@@ -57,9 +57,9 @@ function Home(){
 
 function Card({project:p}){
   const title = p.image.endsWith('/masahif.svg')?t('Quran Editions',p.name,'Издания Корана'):p.name
-  return h('article',{className:'card'},h('img',{src:p.image,alt:'',width:640,height:320}),
+  return h('article',{className:'card',id:p.url.split('/').pop().toLowerCase()},h('img',{src:p.image,alt:'',width:640,height:320}),
     h('h3',{dir:'auto'},title),h('p',null,t(p.en,p.description,p.ru)),
-    p.licensePath?h('a',{href:p.url+'/'+p.licensePath},icon('Scale',18),t('MIT License','رخصة MIT','Лицензия MIT')):null,
+    p.license==='MIT'?h('a',{href:p.url+'/blob/main/LICENSE'},icon('Scale',18),t('MIT License','رخصة MIT','Лицензия MIT')):null,
     h('a',{href:p.url,dir:'ltr'},icon('Github',18),'GitHub',icon('ArrowUpRight',18)))
 }
 function Projects(){
@@ -74,7 +74,7 @@ function Projects(){
       return h('section',{className:'collection',hidden:i!==0},
         open.length?h('h2',null,t('Free & Open-Source Projects','المشاريع المجانية مفتوحة المصدر','Свободное ПО с открытым кодом')):null,
         c.projects.length?cards(open):t('No projects yet','لا توجد مشاريع بعد','Проектов пока нет'),
-        ...restricted.map(project=>h('section',{id:project.url.split('/').pop().toLowerCase()},
+        ...restricted.map(project=>h('section',null,
           h('h2',null,project.name,' · ',project.license==='All Rights Reserved'
             ?t('All Rights Reserved','جميع الحقوق محفوظة','Все права защищены'):project.license),
           cards([project]))),
