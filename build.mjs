@@ -22,8 +22,11 @@ function Header({projects}){
       h('a',{href:'index.html#about'},t('About','عن المبادرة','О нас'))),
     h('div',{className:'tools'},
       h('a',{href:github,'aria-label':'GitHub'},icon('Github')),
-      h('label',{className:'language'},icon('Languages'),h('select',{id:'language',name:'language',...label('Language','اللغة','Язык')},
-        ...Object.entries({en:'English',ar:'العربية',ru:'Русский'}).map(([value,name])=>h('option',{value,lang:value},name)))),
+      h('details',{id:'language'},
+        h('summary',{className:'language'},icon('Languages',18),t('English','العربية','Русский'),icon('ChevronDown',15)),
+        h('div',{className:'languages',role:'group',...label('Language','اللغة','Язык')},
+          ...Object.entries({en:'English',ar:'العربية',ru:'Русский'}).map(([value,name])=>
+            h('button',{value,type:'button'},h('bdi',{lang:value},name),icon('Check',17))))),
       h('details',null,h('summary',label('Site Settings','إعدادات الموقع','Настройки сайта'),icon('Settings')),
         h('fieldset',null,h('legend',null,t('Appearance','المظهر','Оформление')),
           ...Object.entries(themes).map(([value,name])=>h('label',null,

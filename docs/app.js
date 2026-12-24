@@ -14,6 +14,9 @@ for (const key of Object.keys(choices)) {
   preference(key, value)
 }
 document.addEventListener('DOMContentLoaded', () => {
+  const language = document.querySelector('#language')
+  const trigger = language.querySelector('summary')
+  const options = [...language.querySelectorAll('button')]
   function refresh(){
     const lang = root.lang
     document.querySelectorAll('[data-en]').forEach(el => {
@@ -22,26 +25,40 @@ document.addEventListener('DOMContentLoaded', () => {
       else el.textContent = label
     })
     document.title = document.querySelector('[aria-current="page"]').textContent+' · CoderaHub'
-    document.querySelector('#language').value = lang
+    options.forEach(item=>item.setAttribute('aria-pressed',String(item.value===lang)))
     document.querySelector('input[value="'+root.dataset.theme+'"]').checked = true
   }
   refresh()
-  document.addEventListener('change',event=>{
-    const {name,value} = event.target
+  function save(name,value){
     if(!Object.hasOwn(choices,name)) return
     preference(name,value)
     try {localStorage.setItem(name,value)} catch {}
     refresh()
+  }
+  document.addEventListener('change',({target})=>save(target.name,target.value))
+  options.forEach(item=>item.onclick=()=>{
+    save('language',item.value)
+    language.open=false
+    trigger.focus({preventScroll:true})
   })
-  const panel = document.querySelector('details')
+  language.addEventListener('keydown',e=>{
+    if(!['ArrowDown','ArrowUp','Home','End'].includes(e.key)) return
+    e.preventDefault()
+    language.open=true
+    const index=options.indexOf(e.target)
+    const next=index<0?options.findIndex(item=>item.value===root.lang):
+      (index+(e.key==='ArrowUp'?-1:1)+options.length)%options.length
+    options[e.key==='Home'?0:e.key==='End'?options.length-1:next].focus()
+  })
+  const panels = document.querySelectorAll('nav details')
   document.addEventListener('keydown',e=>{
-    if(e.key==='Escape' && panel.open){
+    if(e.key==='Escape') for(const panel of panels) if(panel.open){
       panel.open=false
       panel.querySelector('summary').focus()
     }
   })
   for(const type of ['click','focusin']) document.addEventListener(type,e=>{
-    if(!panel.contains(e.target)) panel.open=false
+    for(const panel of panels) if(!panel.contains(e.target)) panel.open=false
   })
   const buttons = document.querySelectorAll('#filters button')
   buttons.forEach((button,index)=>button.onclick=()=>{
