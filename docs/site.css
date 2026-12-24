@@ -34,7 +34,8 @@ a,button,summary,.language{display:inline-flex;gap:10px;align-items:center;justi
 .links a{position:relative;padding:10px 0}
 .links [aria-current]{color:var(--ink)}
 .links a:after{content:"";position:absolute;bottom:0;height:3px;inset-inline:20%;background:var(--gradient);border-radius:5px;transform:scaleX(0);transition:transform .22s ease-out}
-.links a:is([aria-current],:hover,:focus-visible):after{transform:scaleX(1)}
+.links a:is(:hover,:focus-visible):after{transform:scaleX(.68);opacity:.7}
+.links a[aria-current]:after{transform:scaleX(1);opacity:1}
 .tools{gap:10px}
 .tools>a,summary,.language,button,.actions a{border:1px solid var(--line);background:var(--surface);padding:10px;border-radius:13px;min-height:44px}
 .language{gap:5px}
@@ -70,13 +71,42 @@ p{color:var(--soft);text-wrap:pretty}
 .second{transform:rotate(35deg);border-style:dashed}
 .orbit:before,.orbit:after{content:"";position:absolute;top:49%;left:-4px;background:var(--b);box-shadow:0 0 18px 3px var(--b);width:7px;height:7px;border-radius:50%}
 .orbit:after{left:99%}
-.slab{position:absolute;width:46%;aspect-ratio:1;top:calc(42% - var(--level)*20%);animation:drift 6s ease-in-out infinite;animation-delay:calc(var(--level)*-.55s)}
+.slab{
+ --depth:calc(var(--level) - 1);
+ position:absolute;width:46%;aspect-ratio:1;top:calc(42% - var(--level)*20%);
+ animation:unfold 10s ease-in-out infinite
+}
 .face{width:100%;height:100%;display:grid;place-items:center;transform:rotateX(59deg) rotateZ(45deg);border-radius:14%;border:2px solid var(--b);background:linear-gradient(135deg,var(--light),var(--line),var(--mist)),var(--solid);box-shadow:inset 0 0 38px var(--line),4px 4px var(--a),10px 10px var(--solid),12px 12px var(--b),18px 18px 52px var(--line);color:var(--ink)}
 .face:before{content:"";position:absolute;inset:8%;border:1px solid var(--line);border-radius:12%}
 .face svg{transform:rotate(-45deg) scaleY(1.32);width:46%;height:46%;filter:drop-shadow(0 0 12px var(--a))}
 .sat{position:absolute;display:grid;place-items:center;width:11%;aspect-ratio:1;background:var(--surface);border:1px solid var(--line);border-radius:30%;color:var(--b);box-shadow:0 0 32px var(--light)}
-.s0{left:5%;top:26%}.s1{right:3%;top:53%}.s2{bottom:11%;left:10%}
-@keyframes drift{50%{translate:0 -9px}}
+.s0{left:5%;top:26%}.s1{right:3%;top:53%}.s2{bottom:11%;left:4%}
+@media(prefers-reduced-motion:no-preference){
+ .face{overflow:hidden;animation:tilt 10s ease-in-out infinite}
+ .face:after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(90deg,transparent 25%,var(--mist) 45%,var(--line) 50%,transparent 70%);
+  animation:glint 10s calc(var(--level)*.65s - 1.3s) ease-in-out infinite;
+ }
+ @supports (offset-path:ellipse(50% 50%)){
+  .orbit:before,.orbit:after{top:0;left:0;offset-path:ellipse(50% 50%);animation:travel 24s linear infinite}
+  .orbit:after{animation-delay:-12s}
+  .second:before,.second:after{animation-direction:reverse}
+ }
+}
+@keyframes unfold{
+  35%{transform:translate(calc(var(--depth)*7%),calc(var(--depth)*-10% - 2%))}
+  70%{transform:translate(calc(var(--depth)*-6%),calc(var(--depth)*-6% + 1%))}
+}
+@keyframes tilt{
+  35%{transform:rotateX(55deg) rotateZ(calc(45deg + var(--depth)*9deg))}
+  70%{transform:rotateX(61deg) rotateZ(calc(45deg - var(--depth)*6deg))}
+}
+@keyframes glint{
+  0%,18%{transform:translateX(-100%)}
+  50%,100%{transform:translateX(100%)}
+}
+@keyframes travel{to{offset-distance:100%}}
 #about{padding:36px 0 66px;border-top:1px solid var(--line)}
 h2{font-size:clamp(25px,2.5vw,34px);letter-spacing:-.035em}
 #about>p{max-width:780px;margin:8px 0 26px}
