@@ -24,3 +24,4 @@
 - PASS · AI Message Writer transferred to CoderaHub with repository ID 1425316472 preserved and owner-approved public visibility. Anonymous HTTP 200. Edge checked localized rights, image, link, 4/3/2 counts and 360/1440 layouts.
 - PASS · GitHub recognized MIT at Git Command Manager f19ef41. Static build verified all three Windows cards in the open-source group and localized license link.
 - PASS · Nine project repositories recognized as MIT by GitHub. Edge verified localized open-source groups, the AI Message Writer anchor, 4/3/2 cards and nine direct license links at 360 and 1440 px.
+- PASS · Edge confirmed stationary navigation without hover shadows on both pages, distinct layer transforms at three animation phases at 390 and 1440 px, and no animation under reduced motion. CSS only.
