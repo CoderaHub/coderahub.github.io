@@ -51,6 +51,8 @@ node build.mjs
 - Edit [the stylesheet](docs/site.css) for theme tokens and responsive layouts, and [the browser script](docs/app.js) for settings and category behavior.
 - Before committing, check navigation, keyboard focus, theme persistence, category links and narrow screens. Review the generated changes with `git diff`.
 
-## Attribution
+## License and Attribution
+
+The original website code is available under the [MIT License](LICENSE). The [Lucide icons](docs/lucide-license.txt) and fonts retain their own licenses.
 
 [Manrope](docs/manrope-license.txt) and Noto Sans Arabic are bundled under the [SIL Open Font License](docs/font-license.txt). Each linked project governs its own code and assets. Its license does not automatically apply to this website.
