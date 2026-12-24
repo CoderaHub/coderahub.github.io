@@ -28,3 +28,4 @@
 - PASS · Edge checked header motion, stable wordmark geometry and reduced motion on both pages, four themes and three viewport/language pairs. Reviewed desktop and Arabic mobile captures.
 - PASS · Edge tested both pages in all four themes at 360 px Arabic and 1280 px English. Reviewed raised header in Glass Blue and Cloud Blue.
 - Revised header to softer relief after owner review. Captured four Edge previews.
+- PASS · Edge checked language selection, persistence, keyboard and outside dismissal, settings exclusion and popup bounds on both pages in all themes. Reviewed English desktop and Arabic mobile.
