@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 384" width="1280" height="384" role="img" aria-labelledby="title">
+<title id="title">CoderaHub Official Website — Human direction. AI-assisted development.</title>
+<defs>
+ <radialGradient id="sky" cx=".79" cy=".45" r=".74"><stop stop-color="#124e87"/><stop offset=".54" stop-color="#0a244b"/><stop offset="1" stop-color="#05152e"/></radialGradient>
+ <linearGradient id="ice" x2="1" y2="1"><stop stop-color="#70f8ff"/><stop offset=".5" stop-color="#78bdff"/><stop offset="1" stop-color="#458efc"/></linearGradient>
+ <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M0 40V0H40" fill="none" stroke="#79deff" opacity=".11"/></pattern>
+ <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="6"/></filter>
+ <g id="node"><circle r="11" filter="url(#glow)" fill="#60eaff"/><circle r="5" fill="#deffff"/></g>
+ <path id="hex" d="M990 26 1134 109V275L990 358 846 275V109Z"/>
+</defs>
+<rect width="1280" height="384" fill="url(#sky)"/>
+<path fill="url(#grid)" d="M620 0h660v384H620z"/>
+<g stroke="url(#ice)" fill="none">
+ <path opacity=".4" d="M600 384 783 278 846 109 990 26 1200 58 1280 182 1134 275 1210 384M783 278 846 275 763 70 660 0M763 70 990 26 1134 109 1200 58 1134 275 1280 318M846 275 720 384"/>
+ <use href="#hex" fill="#0d3768" fill-opacity=".8" stroke-width="2"/>
+ <use href="#hex" transform="translate(99 19.2) scale(.9)" opacity=".4"/>
+ <path stroke-width="5" d="M980 151 944 130 899 156V226L944 252 980 231M1008 144V256M1008 199 1080 166M1080 126V238"/>
+ <path opacity=".6" d="M980 151 921 179 944 130 899 226 980 231 921 209 944 252M899 156 921 179V209L899 226M1008 144 1080 166 1008 256"/>
+</g>
+<use href="#node" x="783" y="278"/>
+<use href="#node" x="846" y="109"/>
+<use href="#node" x="1200" y="58"/>
+<use href="#node" x="1134" y="275"/>
+<use href="#node" x="990" y="26"/>
+<use href="#node" x="980" y="151"/>
+<use href="#node" x="944" y="130"/>
+<use href="#node" x="899" y="156"/>
+<use href="#node" x="899" y="226"/>
+<use href="#node" x="944" y="252"/>
+<use href="#node" x="980" y="231"/>
+<use href="#node" x="1008" y="144"/>
+<use href="#node" x="1008" y="256"/>
+<use href="#node" x="1008" y="199"/>
+<use href="#node" x="1080" y="166"/>
+<use href="#node" x="1080" y="126"/>
+<use href="#node" x="1080" y="238"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+ <text x="76" y="147" font-size="82" font-weight="700" fill="#f4faff" letter-spacing="-3">CoderaHub</text>
+ <text x="79" y="220" font-size="56" font-weight="600" fill="url(#ice)">Official Website</text>
+ <path stroke="#60ebef" stroke-width="4" d="M82 262h76"/>
+ <text x="80" y="313" font-size="25" fill="#c4ddf5">Human direction. AI-assisted development.</text>
+</g></svg>
