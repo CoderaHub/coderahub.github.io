@@ -44,6 +44,7 @@ for (const [file,title,body] of [['index.html','الرئيسية',home],['projec
 <svg style="display:none" aria-hidden="true">${symbols}</svg>
 <header><nav><a class="brand" dir="ltr" href="index.html">${mark} CoderaHub</a>
 <div class="links">${[['index.html','الرئيسية'],['projects.html','المشاريع'],['index.html#about','عن المبادرة']].map(([url,label])=>`<a href="${url}" ${url===file?'aria-current="page"':''}>${label}</a>`).join('')}</div>
+<a class="profile" href="https://github.com/CoderaHub" aria-label="CoderaHub على GitHub" title="GitHub">${icon('github')}</a>
 <div class="settings"><button id="toggle" aria-expanded="false" aria-controls="settings" aria-label="إعدادات الموقع" title="إعدادات الموقع">${icon('gear')}</button>
 <div id="settings" hidden><strong>إعدادات الموقع</strong><fieldset><legend>المظهر</legend>
 ${['Cloud Blue','Glass Blue','Deep Teal'].map((name,i)=>`<label><input type="radio" name="theme" value="${['cloud','glass','teal'][i]}"><bdi>${name}</bdi><i></i></label>`).join('')}
