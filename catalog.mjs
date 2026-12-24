@@ -72,7 +72,8 @@ export const categories = [
         "description": "استكشف أوامر Git وأدر المستودعات المحلية وتعامَل مع GitHub من واجهة طرفية.",
         "url": "https://github.com/CoderaHub/Git-Command-Manager",
         "image": "cards/git.svg",
-        "license": null,
+        "license": "MIT",
+        "licensePath": "blob/main/LICENSE",
         "en": "Explore Git commands, manage local repositories and work with GitHub from the terminal.",
         "ru": "Изучайте команды Git, управляйте локальными репозиториями и работайте с GitHub из терминала."
       }

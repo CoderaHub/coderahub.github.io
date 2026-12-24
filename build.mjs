@@ -59,6 +59,7 @@ function Card({project:p}){
   const title = p.image.endsWith('/masahif.svg')?t('Quran Editions',p.name,'Издания Корана'):p.name
   return h('article',{className:'card'},h('img',{src:p.image,alt:'',width:640,height:320}),
     h('h3',{dir:'auto'},title),h('p',null,t(p.en,p.description,p.ru)),
+    p.licensePath?h('a',{href:p.url+'/'+p.licensePath},icon('Scale',18),t('MIT License','رخصة MIT','Лицензия MIT')):null,
     h('a',{href:p.url,dir:'ltr'},icon('Github',18),'GitHub',icon('ArrowUpRight',18)))
 }
 function Projects(){
