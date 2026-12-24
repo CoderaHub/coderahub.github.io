@@ -25,20 +25,20 @@
 body{margin:0;min-height:100vh;font:500 16px/1.65 Manrope,Noto,sans-serif;color:var(--ink);background:radial-gradient(ellipse at 80% 30%,var(--light),transparent 44%),radial-gradient(circle at 2% 85%,var(--mist),transparent 46%),linear-gradient(125deg,var(--base) 30%,var(--end));overflow-x:clip}
 nav,main{width:min(89%,1210px);margin:auto}
 header{
- --edge:var(--base);--slope:var(--solid);--shine:var(--mist);
- --ridge:color-mix(in srgb,var(--a) 21%,var(--base));
- --rim:color-mix(in srgb,var(--b) 32%,var(--base));
- --shade:#0005;
+ --edge:var(--base);--slope:color-mix(in srgb,var(--solid) 60%,var(--base));--shine:color-mix(in srgb,var(--b) 4%,transparent);
+ --ridge:color-mix(in srgb,var(--a) 11%,var(--base));
+ --rim:color-mix(in srgb,var(--b) 15%,var(--base));
+ --shade:#0002;
  position:relative;z-index:3;
  background:
   radial-gradient(ellipse 67% 85% at 50% 38%,var(--shine),transparent),
   linear-gradient(180deg,var(--rim),var(--slope) 5%,var(--ridge) 37%,var(--slope) 76%,var(--edge) 96%,var(--rim) 98%,var(--edge));
- box-shadow:inset 0 1px #ffffff38,inset 0 -2px var(--shade),
-  0 3px 0 var(--edge),0 5px 7px var(--shade),0 14px 24px -10px var(--shade)
+ box-shadow:inset 0 1px #ffffff1a,inset 0 -1px var(--shade),
+  0 1px 0 var(--edge),0 5px 10px -3px var(--shade)
 }
 [data-theme=cloud] header{
- --ridge:#fff;--rim:#bcd9f5;--shade:#14365c30;
- --slope:#e1efff;--edge:#c4daf1;--shine:#fff9
+ --ridge:#fff;--rim:#d2e6fa;--shade:#14365c1c;
+ --slope:#eff7ff;--edge:#d8e8f9;--shine:#fff5
 }
 
 nav,.links,.tools,.actions,#filters,fieldset label{display:flex;align-items:center;gap:16px}
