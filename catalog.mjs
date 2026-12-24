@@ -1,4 +1,4 @@
-// A null license keeps the project outside the open-source group.
+// Only verified open licenses belong in the open-source group.
 export const categories = [
   {
     "label": "إضافات الذكاء الاصطناعي",
@@ -30,6 +30,15 @@ export const categories = [
         "license": "MIT",
         "en": "An early-stage assistant for reviewing code security, privacy and dependencies.",
         "ru": "Помощник для проверки безопасности кода, конфиденциальности и зависимостей. На ранней стадии разработки."
+      },
+      {
+        "name": "AI Message Writer",
+        "description": "اكتب الرسائل والردود وراجع صياغتها بأسلوبك، مع اختيار لغة التعليمات ولغة الرسالة بشكل مستقل.",
+        "url": "https://github.com/CoderaHub/AI-Message-Writer",
+        "image": "cards/writer.svg",
+        "license": "All Rights Reserved",
+        "en": "Draft, reply to and revise messages in your own voice. Choose separate languages for instructions and output.",
+        "ru": "Пишите и редактируйте сообщения и ответы в своём стиле. Выбирайте язык инструкций и язык ответа отдельно."
       }
     ],
     "en": "AI Plugins",

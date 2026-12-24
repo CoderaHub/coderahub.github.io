@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320">
+<defs>
+ <radialGradient id="sky"><stop stop-color="#126581"/><stop offset="1" stop-color="#031023"/></radialGradient>
+ <linearGradient id="ink" x2="1" y2="1"><stop stop-color="#e0ffff"/><stop offset="1" stop-color="#46ddff"/></linearGradient>
+ <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1" fill="#69dbff" opacity=".25"/></pattern>
+</defs>
+<rect width="640" height="320" fill="url(#sky)"/><rect width="640" height="320" fill="url(#dots)"/>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round">
+ <path stroke="#40d7ff" opacity=".3" d="M0 155Q130 80 320 180T640 155M0 178Q130 100 320 193T640 165M0 191Q130 120 320 209T640 175"/>
+ <path stroke="url(#ink)" stroke-width="5" fill="#08273e" d="M222 70H392Q414 70 414 92V181Q414 203 392 203H280L226 248V203Q200 203 200 181V92Q200 70 222 70Z"/>
+ <path stroke="url(#ink)" stroke-width="10" d="M245 110H368M245 139H324M245 168H300"/>
+ <path fill="#ffbd39" stroke="#ffe497" stroke-width="3" d="M324 228L335 188 440 83Q451 72 462 83L474 95Q484 105 473 116L368 221Z"/>
+ <path stroke="#102739" stroke-width="5" d="M336 189L367 220M426 99L458 131"/>
+</g></svg>

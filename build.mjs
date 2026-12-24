@@ -63,13 +63,20 @@ function Card({project:p}){
 }
 function Projects(){
   return h('main',{className:'projects'},
-    h('h1',null,t('Free & Open-Source Projects','المشاريع المجانية مفتوحة المصدر','Свободное ПО с открытым кодом')),
+    h('h1',null,t('Projects','المشاريع','Проекты')),
     h('div',{id:'filters'},...categories.map((c,i)=>h('button',{'aria-pressed':i===0},icon(c.symbol),t(c.en,c.label,c.ru)))),
     ...categories.map((c,i)=>{
       const other = c.projects.filter(p=>!p.license)
+      const open = c.projects.filter(p=>['MIT','Apache-2.0'].includes(p.license))
+      const restricted = c.projects.filter(p=>p.license && !open.includes(p))
       const cards = list=>h('div',{className:'grid'},...list.map(project=>h(Card,{project})))
       return h('section',{className:'collection',hidden:i!==0},
-        c.projects.length?cards(c.projects.filter(p=>p.license)):t('No projects yet','لا توجد مشاريع بعد','Проектов пока нет'),
+        open.length?h('h2',null,t('Free & Open-Source Projects','المشاريع المجانية مفتوحة المصدر','Свободное ПО с открытым кодом')):null,
+        c.projects.length?cards(open):t('No projects yet','لا توجد مشاريع بعد','Проектов пока нет'),
+        ...restricted.map(project=>h('section',{id:project.url.split('/').pop().toLowerCase()},
+          h('h2',null,project.name,' · ',project.license==='All Rights Reserved'
+            ?t('All Rights Reserved','جميع الحقوق محفوظة','Все права защищены'):project.license),
+          cards([project]))),
         other.length?h('h2',null,t('More Projects · License Unconfirmed','مشاريع أخرى · الترخيص غير مؤكّد','Другие проекты · Лицензия не подтверждена')):null,
         other.length?cards(other):null)
     }))
