@@ -16,7 +16,7 @@ One person directs the work, from choosing a problem and defining the intended b
 
 - **[Home](docs/index.html)** introduces the initiative and its development approach.
 - **[Projects](docs/projects.html)** groups tools by platform and links to each project’s own documentation, source and license information.
-- **Site settings** offer Midnight (default), Cloud Blue, Glass Blue and Deep Teal. English is the default language. Both preferences stay in the visitor’s browser.
+- **Site settings** offer Glass Blue (default), Midnight, Cloud Blue and Deep Teal. English is the default language. Both preferences stay in the visitor’s browser.
 
 ## Run locally
 

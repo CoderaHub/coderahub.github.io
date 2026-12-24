@@ -20,3 +20,4 @@
 - Owner authorized push, publication and local synchronization.
 - PASS · React static build with local Lucide icons and Manrope. English and Midnight on first visit and invalid storage.
 - PASS · Edge over loopback with external requests blocked. Both pages, three languages, four themes, keyboard settings, eight cards, persistence and widths 320/390/820/1440. Corrected narrow viewport overflow.
+- PASS · Edge verified English and Glass Blue defaults, title case, AI Plugins first, Windows Software second and Android App third, card counts in all languages and saved theme restoration.
