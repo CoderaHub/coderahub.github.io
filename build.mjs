@@ -24,7 +24,7 @@ function Header({projects}){
       h('a',{href:github,'aria-label':'GitHub'},icon('Github')),
       h('label',{className:'language'},icon('Languages'),h('select',{id:'language',name:'language',...label('Language','اللغة','Язык')},
         ...Object.entries({en:'English',ar:'العربية',ru:'Русский'}).map(([value,name])=>h('option',{value,lang:value},name)))),
-      h('details',null,h('summary',label('Site settings','إعدادات الموقع','Настройки сайта'),icon('Settings')),
+      h('details',null,h('summary',label('Site Settings','إعدادات الموقع','Настройки сайта'),icon('Settings')),
         h('fieldset',null,h('legend',null,t('Appearance','المظهر','Оформление')),
           ...Object.entries(themes).map(([value,name])=>h('label',null,
             h('input',{type:'radio',name:'theme',value}),h('bdi',null,name),h('i',{'data-theme':value}))))))))
@@ -40,15 +40,15 @@ function Sculpture(){
 
 function Home(){
   const features = [
-    ['BrainCircuit',t('Human direction','إشراف بشري','Решения за человеком'),t('I define the problem, review the code and test the result.','أحدّد المشكلة وأراجع الكود وأختبر النتيجة.','Я ставлю задачу, проверяю код и тестирую результат.')],
-    ['Layers',t('AI-assisted development','تطوير بمساعدة الذكاء الاصطناعي','Разработка с ИИ'),t('I use vibe coding to try different approaches and refine prototypes.','أستخدم أسلوب Vibe Coding لتجربة أفكار مختلفة وتحسين النماذج الأولية.','С помощью вайб-кодинга я сравниваю подходы и дорабатываю прототипы.')],
-    ['GitFork',t('Open source','مصدر مفتوح','Открытый код'),t('Explore the code on GitHub and check each project’s license.','تصفّح الكود على GitHub وراجع ترخيص كل مشروع.','Изучайте код на GitHub и условия лицензии каждого проекта.')]
+    ['BrainCircuit',t('Human Direction','إشراف بشري','Решения за человеком'),t('I define the problem, review the code and test the result.','أحدّد المشكلة وأراجع الكود وأختبر النتيجة.','Я ставлю задачу, проверяю код и тестирую результат.')],
+    ['Layers',t('AI-Assisted Development','تطوير بمساعدة الذكاء الاصطناعي','Разработка с ИИ'),t('I use vibe coding to try different approaches and refine prototypes.','أستخدم أسلوب Vibe Coding لتجربة أفكار مختلفة وتحسين النماذج الأولية.','С помощью вайб-кодинга я сравниваю подходы и дорабатываю прототипы.')],
+    ['GitFork',t('Open Source','مصدر مفتوح','Открытый код'),t('Explore the code on GitHub and check each project’s license.','تصفّح الكود على GitHub وراجع ترخيص كل مشروع.','Изучайте код на GitHub и условия лицензии каждого проекта.')]
   ]
   return h('main',null,h('section',{className:'hero'},
     h('div',{className:'copy'},
-      h('h1',null,t('One developer.','مطوّر واحد.','Один разработчик.'),h('br'),t('Open tools.','أدوات مفتوحة.','Открытые инструменты.')),
+      h('h1',null,t('One Developer.','مطوّر واحد.','Один разработчик.'),h('br'),t('Open Tools.','أدوات مفتوحة.','Открытые инструменты.')),
       h('p',null,t('I build free software with AI, from everyday Android apps to tools for developers on Windows.','أطوّر برمجيات مجانية بمساعدة الذكاء الاصطناعي، من تطبيقات أندرويد للاستخدام اليومي إلى أدوات المطوّرين على ويندوز.','Я создаю бесплатные программы с помощью ИИ — от приложений для Android до инструментов разработчика для Windows.')),
-      h('div',{className:'actions'},h('a',{className:'primary',href:'projects.html'},t('Explore projects','استكشف المشاريع','Все проекты'),icon('ArrowRight')),
+      h('div',{className:'actions'},h('a',{className:'primary',href:'projects.html'},t('Explore Projects','استكشف المشاريع','Все проекты'),icon('ArrowRight')),
         h('a',{href:github,dir:'ltr'},icon('Github'),'GitHub'))),h(Sculpture)),
     h('section',{id:'about'},h('h2',null,t('About CoderaHub','عن مبادرة CoderaHub','О CoderaHub')),
       h('p',null,t('CoderaHub is an independent online initiative run by one person. It has no commercial activity, registered company or physical office.','مبادرة شخصية مستقلة تعمل عبر الإنترنت، بلا نشاط تجاري أو مقر فعلي، وليست شركة مسجلة.','CoderaHub — личная некоммерческая онлайн-инициатива без зарегистрированной компании и физического офиса.')),
@@ -56,27 +56,27 @@ function Home(){
 }
 
 function Card({project:p}){
-  const title = p.image.endsWith('/masahif.svg')?t('Quran editions',p.name,'Издания Корана'):p.name
+  const title = p.image.endsWith('/masahif.svg')?t('Quran Editions',p.name,'Издания Корана'):p.name
   return h('article',{className:'card'},h('img',{src:p.image,alt:'',width:640,height:320}),
     h('h3',{dir:'auto'},title),h('p',null,t(p.en,p.description,p.ru)),
     h('a',{href:p.url,dir:'ltr'},icon('Github',18),'GitHub',icon('ArrowUpRight',18)))
 }
 function Projects(){
   return h('main',{className:'projects'},
-    h('h1',null,t('Free & open-source projects','المشاريع المجانية مفتوحة المصدر','Свободное ПО с открытым кодом')),
+    h('h1',null,t('Free & Open-Source Projects','المشاريع المجانية مفتوحة المصدر','Свободное ПО с открытым кодом')),
     h('div',{id:'filters'},...categories.map((c,i)=>h('button',{'aria-pressed':i===0},icon(c.symbol),t(c.en,c.label,c.ru)))),
     ...categories.map((c,i)=>{
       const other = c.projects.filter(p=>!p.license)
       const cards = list=>h('div',{className:'grid'},...list.map(project=>h(Card,{project})))
       return h('section',{className:'collection',hidden:i!==0},
         c.projects.length?cards(c.projects.filter(p=>p.license)):t('No projects yet','لا توجد مشاريع بعد','Проектов пока нет'),
-        other.length?h('h2',null,t('More projects · License unconfirmed','مشاريع أخرى · الترخيص غير مؤكّد','Другие проекты · Лицензия не подтверждена')):null,
+        other.length?h('h2',null,t('More Projects · License Unconfirmed','مشاريع أخرى · الترخيص غير مؤكّد','Другие проекты · Лицензия не подтверждена')):null,
         other.length?cards(other):null)
     }))
 }
 for(const projects of [false,true]){
   const body = h('body',null,h(Header,{projects}),h(projects?Projects:Home))
   writeFileSync(projects?'docs/projects.html':'docs/index.html',
-    '<!doctype html><html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+
+    '<!doctype html><html lang="en" dir="ltr" data-theme="glass"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+
     (projects?'Projects':'Home')+' · CoderaHub</title><script src="app.js"></script><link rel="stylesheet" href="site.css"></head>'+renderToStaticMarkup(body)+'</html>\n')
 }

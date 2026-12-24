@@ -1,34 +1,7 @@
 // A null license keeps the project outside the open-source group.
 export const categories = [
   {
-    "label": "تطبيقات أندرويد",
-    "icon": "android",
-    "projects": [
-      {
-        "name": "Timeora",
-        "description": "قارن التوقيت بين المدن وخطّط للاجتماعات عبر المناطق الزمنية دون اتصال بالإنترنت.",
-        "url": "https://github.com/CoderaHub/Timeora",
-        "image": "cards/timeora.svg",
-        "license": "MIT",
-        "en": "Compare world clocks and plan meetings across time zones offline.",
-        "ru": "Сравнивайте время в разных городах и планируйте встречи без интернета."
-      },
-      {
-        "name": "مصاحف القرآن الكريم",
-        "description": "اقرأ القرآن وراجع حفظك في سبع طبعات مدمجة على أندرويد دون اتصال بالإنترنت.",
-        "url": "https://github.com/CoderaHub/Masahif-Al-Quran-Al-Karim",
-        "image": "cards/masahif.svg",
-        "license": null,
-        "en": "Read and memorize the Quran offline with seven built-in editions for Android.",
-        "ru": "Читайте и заучивайте Коран без интернета. В приложение для Android встроено семь изданий."
-      }
-    ],
-    "en": "Android apps",
-    "ru": "Приложения Android",
-    "symbol": "Smartphone"
-  },
-  {
-    "label": "إضافات ChatGPT والذكاء الاصطناعي",
+    "label": "إضافات الذكاء الاصطناعي",
     "icon": "chip",
     "projects": [
       {
@@ -59,8 +32,8 @@ export const categories = [
         "ru": "Помощник для проверки безопасности кода, конфиденциальности и зависимостей. На ранней стадии разработки."
       }
     ],
-    "en": "ChatGPT & AI plugins",
-    "ru": "Плагины ChatGPT и ИИ",
+    "en": "AI Plugins",
+    "ru": "Плагины ИИ",
     "symbol": "Cpu"
   },
   {
@@ -95,8 +68,35 @@ export const categories = [
         "ru": "Изучайте команды Git, управляйте локальными репозиториями и работайте с GitHub из терминала."
       }
     ],
-    "en": "Windows software",
+    "en": "Windows Software",
     "ru": "Программы Windows",
     "symbol": "Monitor"
+  },
+  {
+    "label": "تطبيقات أندرويد",
+    "icon": "android",
+    "projects": [
+      {
+        "name": "Timeora",
+        "description": "قارن التوقيت بين المدن وخطّط للاجتماعات عبر المناطق الزمنية دون اتصال بالإنترنت.",
+        "url": "https://github.com/CoderaHub/Timeora",
+        "image": "cards/timeora.svg",
+        "license": "MIT",
+        "en": "Compare world clocks and plan meetings across time zones offline.",
+        "ru": "Сравнивайте время в разных городах и планируйте встречи без интернета."
+      },
+      {
+        "name": "مصاحف القرآن الكريم",
+        "description": "اقرأ القرآن وراجع حفظك في سبع طبعات مدمجة على أندرويد دون اتصال بالإنترنت.",
+        "url": "https://github.com/CoderaHub/Masahif-Al-Quran-Al-Karim",
+        "image": "cards/masahif.svg",
+        "license": null,
+        "en": "Read and memorize the Quran offline with seven built-in editions for Android.",
+        "ru": "Читайте и заучивайте Коран без интернета. В приложение для Android встроено семь изданий."
+      }
+    ],
+    "en": "Android App",
+    "ru": "Приложения Android",
+    "symbol": "Smartphone"
   }
 ]

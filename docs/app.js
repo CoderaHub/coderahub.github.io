@@ -1,5 +1,5 @@
 const root = document.documentElement
-const choices = {theme:['dark','cloud','glass','teal'], language:['en','ar','ru']}
+const choices = {theme:['glass','dark','cloud','teal'], language:['en','ar','ru']}
 function preference(key, value) {
   if (!choices[key].includes(value)) value = choices[key][0]
   if (key === 'theme') root.dataset.theme = value
