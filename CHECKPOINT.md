@@ -22,3 +22,4 @@
 - PASS · Edge over loopback with external requests blocked. Both pages, three languages, four themes, keyboard settings, eight cards, persistence and widths 320/390/820/1440. Corrected narrow viewport overflow.
 - PASS · Edge verified English and Glass Blue defaults, title case, AI Plugins first, Windows Software second and Android App third, card counts in all languages and saved theme restoration.
 - PASS · AI Message Writer transferred to CoderaHub with repository ID 1425316472 preserved and owner-approved public visibility. Anonymous HTTP 200. Edge checked localized rights, image, link, 4/3/2 counts and 360/1440 layouts.
+- PASS · GitHub recognized MIT at Git Command Manager f19ef41. Static build verified all three Windows cards in the open-source group and localized license link.
