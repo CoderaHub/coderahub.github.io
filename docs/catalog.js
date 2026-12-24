@@ -7,14 +7,14 @@ const categories = [
       {
         "name": "Timeora",
         "description": "قارن التوقيت بين المدن وخطّط للاجتماعات عبر المناطق الزمنية دون اتصال بالإنترنت.",
-        "url": "https://github.com/Abdulrahman3M/Timeora",
+        "url": "https://github.com/CoderaHub/Timeora",
         "image": "cards/timeora.svg",
         "license": "MIT"
       },
       {
         "name": "مصاحف القرآن الكريم",
         "description": "اقرأ القرآن وراجع حفظك في سبع طبعات مدمجة على أندرويد دون اتصال بالإنترنت.",
-        "url": "https://github.com/Abdulrahman3M/Masahif-Al-Quran-Al-Karim",
+        "url": "https://github.com/CoderaHub/Masahif-Al-Quran-Al-Karim",
         "image": "cards/masahif.svg",
         "license": null
       }
@@ -27,21 +27,21 @@ const categories = [
       {
         "name": "AI Project Manager (AIPM)",
         "description": "نظّم مهام تطوير البرمجيات محليًا ونسّق عمل الوكلاء والمهارات وأدوات الأتمتة.",
-        "url": "https://github.com/Abdulrahman3M/AI-Project-Manager-AIPM",
+        "url": "https://github.com/CoderaHub/AI-Project-Manager-AIPM",
         "image": "cards/aipm.svg",
         "license": "Apache-2.0"
       },
       {
         "name": "AI Live Translator",
         "description": "ترجم المحادثات في الاتجاهين وملفات الترجمة النصية بمساعدة أدوات الذكاء الاصطناعي المتوافقة.",
-        "url": "https://github.com/Abdulrahman3M/AI-Live-Translator",
+        "url": "https://github.com/CoderaHub/AI-Live-Translator",
         "image": "cards/translator.svg",
         "license": "MIT"
       },
       {
         "name": "AI Security Manager",
         "description": "أداة في مرحلة مبكرة تساعد على مراجعة أمان الكود والخصوصية والاعتماديات.",
-        "url": "https://github.com/Abdulrahman3M/AI-Security-Manager",
+        "url": "https://github.com/CoderaHub/AI-Security-Manager",
         "image": "cards/security.svg",
         "license": "MIT"
       }

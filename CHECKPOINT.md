@@ -11,3 +11,7 @@
 - PASS · English README, custom cover, navigation profile link and eight local card illustrations. Read eight public repository READMEs. Six verified MIT or Apache-2.0 licenses.
 - UNVERIFIED · Code licenses for Masahif and Git Command Manager. Listed separately within their categories.
 - PASS · Extracted git archive, ran node build.mjs, checked JavaScript and parsed nine SVGs. Edge via node Work-Space/test.cjs on loopback verified cover, profile, 2/3/3 cards, eight exact destinations and image loads at 320/390/820/1280 widths. Reviewed desktop preview.
+
+
+## Publication and repository transfers
+- Owner explicitly approved publication and transfer of the eight named public projects into CoderaHub on December 24, 2026. All eight transfers retained their repository IDs and public visibility. Updated the catalog to the new URLs. GitHub Pages source main:/docs was configured after pushing f53304e. The Masahif policy branch was preserved; verify the new policy URL and update the Play Console draft link independently.

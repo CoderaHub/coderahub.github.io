@@ -16,9 +16,9 @@ CoderaHub is a personal, independent, startup-style online initiative dedicated 
 - Prefer React and a static production build that can be hosted on GitHub Pages. Bundle runtime dependencies locally; do not rely on a CDN, third-party runtime API, or remote rendering service.
 - Consider React Flow for meaningful interactive node/edge diagrams or project relationship visualizations, not as a mandatory dependency for basic cards or navigation.
 - Consider Three.js for tasteful, lightweight 3D or animated visuals where they genuinely improve the experience. Respect prefers-reduced-motion, provide usable static fallbacks, and avoid excessive bundle size or GPU cost.
-- Keep the basic site fast and functional on mobile devices even if optional visual effects are unavailable. Do not implement these choices until the owner approves the concept.
+- Keep the basic site fast and functional on mobile devices even if optional visual effects are unavailable. The owner approved the design and implementation on December 24, 2026. Preserve the approved three themes and separate Home and Projects pages.
 
 ## Current scope and approval
-- This repository is initialized with this planning document only. Prepare several distinct visual design concepts for review in the Codex conversation, showing Home and the separate Projects experience, not a working website.
-- Do not implement the website, enable GitHub Pages, deploy, or publish additional assets until the owner approves a design and explicitly requests the next phase.
+- The owner has approved implementation and publication of the static website and the eight specified public projects. Keep the website deployed from main:/docs on GitHub Pages.
+- Further scope changes, additional project transfers, and publication beyond the current approved website and projects require owner authorization.
 - Do not modify unrelated repositories, expose private information or credentials, invent partnerships or business claims, or choose a software license without the owner’s authorization.
